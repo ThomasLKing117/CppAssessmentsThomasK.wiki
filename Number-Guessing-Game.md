@@ -1,23 +1,29 @@
 # I. Requirements
 
-## 1. Description of Problem
+## I. 1 Description of Problem
 
-- **Name**: Number Guessing Game
+- **Name:** Number Guessing Game
 
-- **Problem Statement**: Number guessing game is supposed to guess the users number by generating a random number. Then the user will tell the computer if their number is higher, lower or equal to the last guess.
+- **Problem Statement:** Number guessing game is supposed to guess the users number by generating a random number. Then the user will tell the computer if their number is higher, lower or eqaul to the last guess.
 
-- **Problem Specifications**:
+- **Problem Specifications:**
+    - Create a program that will correctly identify the number a user is thinking.
+    - The program will prompt the user to think of a number.
+    - Once the user has thought of a number the user must tell the computer to begin guessing.
+    - The computer will begin guessing numbers by printing it's guess to the console.
+    - After each guess, the user must tell the computer if the guessed number is less than, greater than, or equal to the number the user is thinking.
+    - The program will finish when either ,the computer has guessed the correct number or when the application is forced to quit.
 
-## 2. Input Information
+## I. 2 Input Information
 
-## 3. Output Information
+## I. 3 Output Information
 
-## 4. User Interface Information
+## I. 4 User Interface Information
 
 # II. Design
 
-## 1. System Architecture
+## II. 1 System Architecture
 
-## 2. User Interface
+## II. 2 User Interface
 
-## 3. Object Information
+## II. 3 Object Information
