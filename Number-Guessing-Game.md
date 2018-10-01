@@ -20,7 +20,8 @@
 
 ## I. 4 User Interface Information
 
-- The user enters whether or not the answer the computer gives is less than, greater than, or equal to their number.
+- The user enters whether or not the answer the computer gives is less than (<), greater than (>), or equal to (=) their number.
+- Then the user will be prompted to enter a (+) or (-) which will either restart the program or end the program.
 
 # II. Design
 
@@ -29,3 +30,5 @@
 ## II. 2 User Interface
 
 ## II. 3 Object Information
+
+# III. Source Code
