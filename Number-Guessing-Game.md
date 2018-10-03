@@ -40,6 +40,9 @@ N/A
 
 ## II. 1 System Architecture
 
+| int main() |
+|------------|
+
 ## II. 2 User Interface
 
 ![User Interface gif](https://media.giphy.com/media/1zgQCNyO6FOD5JtqCt/giphy.gif)
@@ -47,6 +50,7 @@ N/A
 # III. Source Code
 
 Source.cpp
+```cpp
 
     #include <iostream>
     #include <cstdlib> 
@@ -78,7 +82,7 @@ Source.cpp
 		{
 			guess = rand() % 100 + 1;
 		}
-		//This is where the user tells the computer whether or not its guess was to high, low, or equal to the users guess
+		//This is where the user tells the computer whether or not its guess    was to high, low, or equal to the users guess
 		{
 			std::cout << "Computer guess, " << guess << std::endl;
 			std::cout << "Is your number eqaul to(=), less than(<), or greater than(>), your number?" << std::endl;
@@ -138,3 +142,4 @@ Source.cpp
 	{
 		return 0;
 	}
+```
