@@ -1,4 +1,4 @@
-# Number Guessing Game Documentaion
+# Number Guessing Game Documentation
 
 |Thomas King|
 |-----------|
@@ -28,9 +28,9 @@ N/A
 
 ### I. 3 Output Information
 
-- The application will show a message to the user with instrcution on how to play.
+- The application will show a message to the user with instruction on how to play.
 
-- Then the application will display the computers guess, and then will prompt the user to enter < (less than), = (eqault to), or > (greater than).
+- Then the application will display the computers guess, and then will prompt the user to enter < (less than), = (equal to), or > (greater than).
 
 - If an invalid response is inputted the program will display an error message and the application will close.
 
