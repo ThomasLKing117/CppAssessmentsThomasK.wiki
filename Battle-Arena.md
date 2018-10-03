@@ -37,7 +37,7 @@ N/A
 
 - The user only has to press enter to go through the simulation.
 
-- Once the simulation ends the user will be propted to play it back agian or close the application.
+- Once the simulation ends the user will be prompted to play it back again or close the application.
 
 ## II. Design
 
