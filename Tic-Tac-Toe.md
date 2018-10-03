@@ -29,6 +29,12 @@ N/A
 
 ### I. 4 User Interface Information
 
+- The user will be prompted whether it is X or O's turn.
+
+- Then the user will choose where they want to place their token
+
+- Then the user will be prompted to enter a (+) or (-) which will either restart the program or end the program.
+
 ## II. Design
 
 ### II. 1 System Architecture
