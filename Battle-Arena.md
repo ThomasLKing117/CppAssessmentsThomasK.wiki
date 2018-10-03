@@ -27,7 +27,15 @@ N/A
 
 ### I. 3 Output Information
 
+- The application will display the two forces health and power to the console.
+
+- Next they will fight taking away from each others health, they will repeat this process until one force remains.
+
+- Once one force has lost it the simulation will display the winner then the application will close.
+
 ### I. 4 User Interface Information
+
+- The user only has to press enter to go through the simulation.
 
 ## II. Design
 
