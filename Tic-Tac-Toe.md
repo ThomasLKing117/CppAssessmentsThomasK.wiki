@@ -10,11 +10,20 @@
 
 ### I. 1 Description of Problem
 
-- **Name:**
+- **Name:** Tic Tac Toe
 
 - **Problem Statement:**
 
 - **Problem Specifications:**
+    -  You are to create a program that will allow two players on the same computer to play a game of Tic Tac Toe
+
+    - Tic Tac Toe is a game where two players will alternate placing a token on a 3 by 3 grid.
+
+    - The player to get three of their respective tokens in a row wins.
+
+    - A player's token is determined by their player number.
+
+    - First player is X, second player is O
 
 ### I. 2 Input Information
 
