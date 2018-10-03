@@ -12,7 +12,7 @@
 
 - **Name:** Battle Arena
 
-- **Problem Statement:**
+- **Problem Statement:** This application should simulate a battle between two oppopsing forces. They will fight until there is only one winner.
 
 - **Problem Specifications:**
     - A custom class is used to instantiate members of each force
