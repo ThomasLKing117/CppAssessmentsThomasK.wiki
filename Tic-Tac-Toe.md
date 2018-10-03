@@ -1,20 +1,34 @@
-# I. Requirements
+# Tic Tac Toe Documentaion
 
-## I. 1 Description of Problem
+|Thomas King|
+|-----------|
+|Matthew Williamson|
+|s188036|
+|IntroC++|
 
-## I. 2 Input Information
+## I. Requirements
 
-## I. 3 Output Information
+### I. 1 Description of Problem
 
-## I. 4 User Interface Information
+- **Name:**
 
-# II. Design
+- **Problem Statement:**
 
-## II. 1 System Architecture
+- **Problem Specifications:**
 
-## II. 2 User Interface
+### I. 2 Input Information
 
-# III. Source Code
+### I. 3 Output Information
+
+### I. 4 User Interface Information
+
+## II. Design
+
+### II. 1 System Architecture
+
+### II. 2 User Interface
+
+## III. Source Code
 
 Source.cpp
 ```cpp
