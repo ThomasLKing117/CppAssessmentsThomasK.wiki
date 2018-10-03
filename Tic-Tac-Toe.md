@@ -12,7 +12,7 @@
 
 - **Name:** Tic Tac Toe
 
-- **Problem Statement:**
+- **Problem Statement:** 
 
 - **Problem Specifications:**
     -  You are to create a program that will allow two players on the same computer to play a game of Tic Tac Toe
@@ -27,7 +27,11 @@
 
 ### I. 2 Input Information
 
+N/A
+
 ### I. 3 Output Information
+
+
 
 ### I. 4 User Interface Information
 
