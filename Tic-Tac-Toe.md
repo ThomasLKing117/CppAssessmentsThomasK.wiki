@@ -35,6 +35,8 @@ N/A
 
 ### II. 2 User Interface
 
+![User Interface Gif](https://media.giphy.com/media/1rRs4XItdTkHvK7UEA/giphy.gif)
+
 ## III. Source Code
 
 Source.cpp
