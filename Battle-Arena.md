@@ -46,16 +46,16 @@ N/A
 |Class Hero|Class Game|Class Stack|
 |-|-|-|
 |- int mHealth|+ Hero Battle(Hero&, Hero&)|- Hero mData[]|
-|- int mPower||- int mCount|
-|- const char* mName||+ Hero Top()|
-|+ Hero()||+ bool pop()|
-|+ void GetName(const char*)||+ bool push(Hero*)|
-|+ void PrintName()||+ bool isEmpty()|
-|+ void Fight(Hero*)||+ bool isFull()|
-|+ bool IsAlive()||
-|+ void TakeDamage(int)||
-|+ int GetHealth()||
-|+ int GetPower()||
+|- int mPower|N/A|- int mCount|
+|- const char* mName|N/A|+ Hero Top()|
+|+ Hero()|N/A|+ bool pop()|
+|+ void GetName(const char*)|N/A|+ bool push(Hero*)|
+|+ void PrintName()|N/A|+ bool isEmpty()|
+|+ void Fight(Hero*)|N/A|+ bool isFull()|
+|+ bool IsAlive()|N/A|N/A|
+|+ void TakeDamage(int)|N/A|N/A|
+|+ int GetHealth()|N/A|N/A|
+|+ int GetPower()|N/A|N/A|
 
 ### II. 2 User Interface
 
