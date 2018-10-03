@@ -12,7 +12,7 @@
 
 - **Name:** Tic Tac Toe
 
-- **Problem Statement:** 
+- **Problem Statement:** Tic Tac Toe is a game in which to people have two different tokens. The goal is to have 3 of your token in a row while alternating turns.
 
 - **Problem Specifications:**
     -  You are to create a program that will allow two players on the same computer to play a game of Tic Tac Toe
