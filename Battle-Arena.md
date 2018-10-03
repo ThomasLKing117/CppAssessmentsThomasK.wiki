@@ -12,7 +12,7 @@
 
 - **Name:** Battle Arena
 
-- **Problem Statement:** This application should simulate a battle between two oppopsing forces. They will fight until there is only one winner.
+- **Problem Statement:** This application should simulate a battle between two opposing forces. They will fight until there is only one winner.
 
 - **Problem Specifications:**
     - A custom class is used to instantiate members of each force
@@ -185,7 +185,7 @@ N/A
 			- **Type:** Hero
 			- **Range:** A Hero type
 		- **Name:** mCount
-			- **Decription:** This is used to increment through the "team"
+			- **Description:** This is used to increment through the "team"
 			- **Type:** int
 			- **Range:** The integer value 0
 	- **Class Operations:**
