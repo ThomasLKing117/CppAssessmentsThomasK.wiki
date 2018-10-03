@@ -175,6 +175,58 @@ N/A
 				- The Hero types will fight until one of them is dead
 			- **Visibility:** Public
 
+- Class
+	- **Name:** Stack
+	- **Description:** This is puts the Hero types on a "team"
+	- **Base Class:** N/A
+	- **Class Attributes:**
+		- **Name:** mData[]
+			- **Description:** Limits the amount of spots on a "team"
+			- **Type:** Hero
+			- **Range:** A Hero type
+		- **Name:** mCount
+			- **Decription:** This is used to increment through the "team"
+			- **Type:** int
+			- **Range:** The integer value 0
+	- **Class Operations:**
+		- **prototype** Top()
+			- **Description:** The value at the last index of the Stack
+			- **Pre-Conditions:**
+				-  Hero is created
+				- Stack is created
+			- **Post-Conditions:**
+			- **Visibility:** public
+		- **prototype** pop()
+			- **Description:** Takes Hero off the Top of the Stack
+			- **Pre-Conditions:**
+				-  Hero is created
+				- Stack is created
+			- **Post-Conditions:**
+			- **Visibility:** public
+		- **prototype** push(Hero*)
+			- **Description:** Puts Hero on the Top of Stack
+			- **Pre-Conditions:**
+				- Hero is created
+				- Stack is created
+			- **Post-Conditions:**
+			- **Visibility:** public
+		- **prototype** isEmpty()
+			- **Description:** Tells if the Stack is empty
+			- **Pre-Conditions:**
+				- Hero is created
+				- Stack is created
+			- **Post-Conditions:**
+				- Stack has no Hero types, which means mData[] has no Hero in it
+			- **Visibility:** public
+		- **prototype** isFull()
+			- **Description:** Tell if the Stack is full
+			- **Pre-Conditions:**
+				- Hero is created
+				- Stack is created
+			- **Post-Conditions:**
+				- Stack has Max amount of Hero types in it, mData[] has no more space
+			- **Visibility:** public
+
 ## III. Source Code
 
 Hero.h
