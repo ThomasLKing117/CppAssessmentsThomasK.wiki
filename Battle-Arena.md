@@ -37,11 +37,15 @@ N/A
 
 - The user only has to press enter to go through the simulation.
 
+- Once the simulation ends the user will be propted to play it back agian or close the application.
+
 ## II. Design
 
 ### II. 1 System Architecture
 
 ### II. 2 User Interface
+
+![User Interface](https://media.giphy.com/media/8PaTpmpOa41BHm49Bh/giphy.gif)
 
 ### II. 3 Object Information
 
