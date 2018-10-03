@@ -88,19 +88,24 @@ N/A
 		- **Name:** mHealth
 			- **Description:** Gives the Hero a value for health
 			- **Type:** int
-			- **Range:** positive integer value
+			- **Range:**
+				- positive integer value
 		- **Name:** mPower
 			- **Description:** Gives the Hero a value for damage
 			- **Type:** int
-			- **Range:** Positive integer value
+			- **Range:**
+				- Positive integer value
 		- **Name:** mName
 			- **Description:** Gives the Hero a name
 			- **Type:** const char*
-			- **Range:** Any characters, and any length of characters
+			- **Range:**
+				- Any characters
+				- Any length of characters
 	- **Class Operations:**
 		- **prototype:** Hero()
 			- **Description:** Default constuctor
-			- **Pre-Conditions:** Hero is created
+			- **Pre-Conditions:**
+				- Hero is created
 			- **Post-Conditions:**
 				- mHealth is assigned 100
 				- mPower is assigned rand() % 100 + 1
@@ -108,47 +113,67 @@ N/A
 			- **Visibility:** Public
 		-  **prototype:** GetName(const char*)
 			- **Description:** Retrieves mName for use
-			- **Pre-Conditions:** Hero is created
+			- **Pre-Conditions:**
+				- Hero is created
 			- **Post-Conditions:**
 				- mName is assigned const char*
 			- **Visibility:** Public
 		-  **prototype:** PrintName()
 			- **Description:** Prints Hero mName to console
-			- **Pre-Conditions:** Hero is created
+			- **Pre-Conditions:**
+				- Hero is created
 			- **Post-Conditions:**
 				- mName is printed to the console
 			- **Visibility:** Public
 		-  **prototype:** Fight(Hero*)
 			- **Description:** Does Damage to Hero*
-			- **Pre-Conditions:** Hero is created
+			- **Pre-Conditions:**
+				- Hero is created
 			- **Post-Conditions:**
 				- Hero* decrements mHealth by value of mPower 
 			- **Visibility:** Public
 		- **prototype:** IsAlive()
 			- **Description:** Tells if Hero mHealth value is greater than zero
-			- **Pre-Conditions:** Hero is created
+			- **Pre-Conditions:**
+				- Hero is created
 			- **Post-Conditions:**
 				- IsAlive returns mHealth > 0
 			- **Visibility:** Public
 		-  **prototype:** TakeDamage(int)
 			- **Description:** decrements integer value from mHealth
-			- **Pre-Conditions:** Hero is created
+			- **Pre-Conditions:**
+				- Hero is created
 			- **Post-Conditions:**
 				- mHealth decrements by integer value
 			- **Visibility:** Public
-		-  **prototype:** GetHealth
+		-  **prototype:** GetHealth()
 			- **Description:** Retrieves mHealth for use
-			- **Pre-Conditions:** Hero is created
+			- **Pre-Conditions:**
+				- Hero is created
 			- **Post-Conditions:**
 				- Returns mHealth
 			- **Visibility:** Public
-		-  **prototype:** GetPower
+		-  **prototype:** GetPower()
 			- **Description:** Retrieves mPower for use
-			- **Pre-Conditions:** Hero is created
+			- **Pre-Conditions:**
+				- Hero is created
 			- **Post-Conditions:**
 				- Returns mPower
 			- **Visibility:** Public
 
+- Class
+	- **Name:** Game
+	- **Description:** This is what the simulation uses to have the Hero types battle
+	- **Base Class:** N/A
+	- **Class Attributes:** N/A
+	- **Class Operations:**
+		- **prototype:** Battle(Hero&, Hero&)
+			- **Description:** This is how two Hero types will fight
+			- **Pre-Conditions:**
+				- Two Hero types are created
+			- **Post-Conditions:**
+				- The Hero types will fight until one of them is dead
+			- **Visibility:** Public
 
 ## III. Source Code
 
