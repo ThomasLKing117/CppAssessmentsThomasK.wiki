@@ -1,4 +1,4 @@
-# Battle Arena
+# Battle Arena Documentation
 
 |Thomas King|
 |-----------|
