@@ -1,4 +1,4 @@
-# Tic Tac Toe Documentaion
+# Tic Tac Toe Documentation
 
 |Thomas King|
 |-----------|
@@ -27,11 +27,11 @@ N/A
 
 ### I. 3 Output Information
 
-- The application will show a message to the user with instrcution on how to play.
+- The application will show a message to the user with instruction on how to play.
 
 - Then the application will prompt the user to enter coordinates to place a token on the board, the process will repeat until their is a winner or a draw.
 
-- The application will then ask the user if they want to play agian
+- The application will then ask the user if they want to play again.
 
 - The game will either restart or the application will end according to the user's response.
 
