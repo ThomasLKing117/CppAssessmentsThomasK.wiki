@@ -43,6 +43,20 @@ N/A
 
 ### II. 1 System Architecture
 
+|Class Hero|Class Game|Class Stack|
+|-|-|-|
+|- int mHealth|+ Hero Battle(Hero&, Hero&)|- Hero mData[]|
+|- int mPower||- int mCount|
+|- const char* mName||+ Hero Top()|
+|+ Hero()||+ bool pop()|
+|+ void GetName(const char*)||+ bool push(Hero*)|
+|+ void PrintName()||+ bool isEmpty()|
+|+ void Fight(Hero*)||+ bool isFull()|
+|+ bool IsAlive()||
+|+ void TakeDamage(int)||
+|+ int GetHealth()||
+|+ int GetPower()||
+
 ### II. 2 User Interface
 
 ![User Interface](https://media.giphy.com/media/8PaTpmpOa41BHm49Bh/giphy.gif)
