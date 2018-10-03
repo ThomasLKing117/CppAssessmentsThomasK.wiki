@@ -1,5 +1,11 @@
 # Battle Arena
 
+|Thomas King|
+|-----------|
+|Matthew Williamson|
+|s188036|
+|IntroC++|
+
 ## I. Requirements
 
 - **Name:**
