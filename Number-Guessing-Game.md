@@ -16,6 +16,8 @@
 
 ## I. 2 Input Information
 
+N/A
+
 ## I. 3 Output Information
 
 - The application will show a message to the user with instrcution on how to play.
@@ -40,10 +42,9 @@
 
 ## II. 2 User Interface
 
-## II. 3 Object Information
-
 # III. Source Code
 
+Source.cpp
 
     #include <iostream>
     #include <cstdlib> 
