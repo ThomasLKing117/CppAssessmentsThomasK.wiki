@@ -48,7 +48,7 @@ N/A
 |- int mHealth
 |- int mPower
 |- const char* mName
-|+ Hero()|+ bool pop()
+|+ Hero()
 |+ void GetName(const char*)
 |+ void PrintName()
 |+ void Fight(Hero*)
@@ -65,16 +65,90 @@ N/A
 |-|
 |- Hero mData[]
 |- int mCount
-|+ Hero Top()|
-|+ bool push(Hero*)|
-|+ bool isEmpty()|
-|+ bool isFull()|
+|+ Hero Top()
+|+ bool pop()
+|+ bool push(Hero*)
+|+ bool isEmpty()
+|+ bool isFull()
+
+|int main()
+|-|
 
 ### II. 2 User Interface
 
 ![User Interface](https://media.giphy.com/media/8PaTpmpOa41BHm49Bh/giphy.gif)
 
 ### II. 3 Object Information
+
+- Class
+	- **Name:** Hero
+	- **Description:** This is used to create a Hero
+	- **Base Class:** N/A
+	- **Class Attributes:**
+		- **Name:** mHealth
+			- **Description:** Gives the Hero a value for health
+			- **Type:** int
+			- **Range:** positive integer value
+		- **Name:** mPower
+			- **Description:** Gives the Hero a value for damage
+			- **Type:** int
+			- **Range:** Positive integer value
+		- **Name:** mName
+			- **Description:** Gives the Hero a name
+			- **Type:** const char*
+			- **Range:** Any characters, and any length of characters
+	- **Class Operations:**
+		- **prototype:** Hero()
+			- **Description:** Default constuctor
+			- **Pre-Conditions:** Hero is created
+			- **Post-Conditions:**
+				- mHealth is assigned 100
+				- mPower is assigned rand() % 100 + 1
+				- mName is assigned new char[255]
+			- **Visibility:** Public
+		-  **prototype:** GetName(const char*)
+			- **Description:** Retrieves mName for use
+			- **Pre-Conditions:** Hero is created
+			- **Post-Conditions:**
+				- mName is assigned const char*
+			- **Visibility:** Public
+		-  **prototype:** PrintName()
+			- **Description:** Prints Hero mName to console
+			- **Pre-Conditions:** Hero is created
+			- **Post-Conditions:**
+				- mName is printed to the console
+			- **Visibility:** Public
+		-  **prototype:** Fight(Hero*)
+			- **Description:** Does Damage to Hero*
+			- **Pre-Conditions:** Hero is created
+			- **Post-Conditions:**
+				- Hero* decrements mHealth by value of mPower 
+			- **Visibility:** Public
+		- **prototype:** IsAlive()
+			- **Description:** Tells if Hero mHealth value is greater than zero
+			- **Pre-Conditions:** Hero is created
+			- **Post-Conditions:**
+				- IsAlive returns mHealth > 0
+			- **Visibility:** Public
+		-  **prototype:** TakeDamage(int)
+			- **Description:** decrements integer value from mHealth
+			- **Pre-Conditions:** Hero is created
+			- **Post-Conditions:**
+				- mHealth decrements by integer value
+			- **Visibility:** Public
+		-  **prototype:** GetHealth
+			- **Description:** Retrieves mHealth for use
+			- **Pre-Conditions:** Hero is created
+			- **Post-Conditions:**
+				- Returns mHealth
+			- **Visibility:** Public
+		-  **prototype:** GetPower
+			- **Description:** Retrieves mPower for use
+			- **Pre-Conditions:** Hero is created
+			- **Post-Conditions:**
+				- Returns mPower
+			- **Visibility:** Public
+
 
 ## III. Source Code
 
