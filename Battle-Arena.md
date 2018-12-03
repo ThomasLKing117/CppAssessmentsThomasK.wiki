@@ -48,7 +48,6 @@ N/A
 |- int mHealth
 |- int mPower
 |- const char* mName
-||
 |+ Hero()
 |+ void GetName(const char*)
 |+ void PrintName()
